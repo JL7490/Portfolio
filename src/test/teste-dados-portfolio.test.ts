@@ -10,7 +10,7 @@ describe("Portfolio requirements", () => {
     ]);
   });
   it("uses the exact contact email supplied by the user", () => {
-    expect(contactEmail).toBe("seila74900@gmail.com");
+    expect(contactEmail).toBe("joao.pereira7490@gmail.com");
   });
   it("preserves the initial development price range", () => {
     expect([suggestedPrices.developmentMin, suggestedPrices.developmentMax]).toEqual([800, 900]);

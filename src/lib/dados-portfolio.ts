@@ -1,4 +1,4 @@
-export const contactEmail = "seila74900@gmail.com";
+export const contactEmail = "joao.pereira7490@gmail.com";
 export const emailLink = `mailto:${contactEmail}?subject=${encodeURIComponent("Vamos conversar sobre meu projeto?")}`;
 export const projects = [
   {

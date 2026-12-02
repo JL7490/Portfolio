@@ -3,7 +3,7 @@
 ## O que é
 Portfólio pessoal em português, apresentado como um **livro animado sobre uma mesa**:
 capa rígida, lombada, páginas que viram, sombras e barra de navegação.
-Contato em destaque: **seila74900@gmail.com**.
+Contato em destaque: **joao.pereira7490@gmail.com**.
 
 ## Stack
 React 19 + TanStack Start v1 (Vite 7) + Tailwind CSS v4 (tokens em `src/estilos.css`).
