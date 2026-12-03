@@ -1,7 +1,18 @@
 import { forwardRef, type ReactNode } from "react";
 import { ArrowRight, ArrowUpRight, BookOpen, MapPin } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import { chapters, contactEmail, emailLink, projects } from "@/lib/dados-portfolio";
+import {
+  chapters,
+  contactEmail,
+  contactPhone,
+  emailLink,
+  githubUrl,
+  instagramUrl,
+  professionalName,
+  professionalTitle,
+  profileSummary,
+  projects,
+} from "@/lib/dados-portfolio";
 import timeImage from "@/assets/projects/livro-tempo.png";
 import hairImage from "@/assets/projects/produto-cabelos.jpg";
 import scarinImage from "@/assets/projects/veiculo-scarin.jpg";
@@ -83,23 +94,22 @@ export function createBookPages(goTo: (page: number) => void) {
   return [
     <BookPage key="cover" number={0} title="Capa" cover>
       <div className="cover-top">
-        <span>Desenvolvimento web</span>
+        <span>Apresentação profissional</span>
         <span>2025 — 2026</span>
       </div>
       <div className="cover-center">
         <BookOpen size={30} strokeWidth={1} />
         <h1 className="cover-title">
-          Sites com
+          João Lucas
           <br />
-          <em>propósito.</em>
+          <em>na web.</em>
         </h1>
         <div className="cover-rule" />
         <p className="cover-copy">
-          Cada negócio tem uma história.
+          Desenvolvedor Front-end Júnior.
           <br />
-          Meu trabalho é ajudá-la a encontrar
-          <br />
-          seu lugar na web.
+          Interfaces responsivas, visuais
+          <br />e feitas para pessoas.
         </p>
         <Button
           variant="chapter"
@@ -110,28 +120,22 @@ export function createBookPages(goTo: (page: number) => void) {
         </Button>
       </div>
       <div className="cover-footer">
-        <span>Um portfólio entre páginas</span>
+        <span>Uma apresentação entre páginas</span>
         <span>Vol. 01</span>
       </div>
     </BookPage>,
     <BookPage key="vision" number={1} title="Minha visão">
-      <span className="page-kicker">Uma presença digital com intenção</span>
+      <span className="page-kicker">Prazer, eu sou João Lucas</span>
       <h2 className="page-title intro-title">
-        Não é só
+        Código,
         <br />
-        sobre um site.
+        criação e
         <br />
-        <em>
-          É sobre o seu
-          <br />
-          negócio.
-        </em>
+        <em>curiosidade.</em>
       </h2>
-      <p className="page-copy">
-        Crio sites claros para apresentar negócios e aproximá-los de seus clientes.
-      </p>
-      <Button variant="chapter" className="px-0 page-action" onClick={() => goTo(5)}>
-        Conheça meus projetos <ArrowUpRight />
+      <p className="page-copy">{profileSummary}</p>
+      <Button variant="chapter" className="px-0 page-action" onClick={() => goTo(9)}>
+        Ver minhas habilidades <ArrowUpRight />
       </Button>
       <div>
         <span className="intro-stamp">
@@ -146,7 +150,9 @@ export function createBookPages(goTo: (page: number) => void) {
         <br />
         <em>uma descoberta.</em>
       </h2>
-      <p className="page-copy">Uma seleção breve de projetos, habilidades e processo.</p>
+      <p className="page-copy">
+        Uma apresentação breve da minha trajetória, do que sei fazer e do que quero construir.
+      </p>
       {chapters.map((c) => (
         <Button key={c.page} variant="chapter" className="chapter-row" onClick={() => goTo(c.page)}>
           <span className="chapter-label">
@@ -159,31 +165,36 @@ export function createBookPages(goTo: (page: number) => void) {
       <p className="small-note">Projetos autorais · 2025 — 2026</p>
     </BookPage>,
     <BookPage key="approach" number={3} title="Além da aparência">
-      <span className="page-kicker">Capítulo 01 · Minha proposta</span>
+      <span className="page-kicker">Capítulo 01 · Meu perfil</span>
       <h2 className="page-title">
-        Bonito é bom.
+        Interfaces que
         <br />
-        <em>Útil é essencial.</em>
+        <em>comunicam.</em>
       </h2>
-      <p className="page-copy">Um bom site une clareza, função e um próximo passo simples.</p>
-      <Quote>Antes das cores, vem a conversa.</Quote>
-      <Detail title="Diferencial">
-        Público, identidade e necessidades orientam a comunicação.
+      <p className="page-copy">
+        Gosto de transformar ideias em experiências digitais claras, responsivas e com identidade
+        visual.
+      </p>
+      <Quote>Aprender fazendo é o meu jeito de evoluir.</Quote>
+      <Detail title="Base técnica">HTML5, CSS3, JavaScript, TypeScript, React e Git.</Detail>
+      <Detail title="Olhar criativo">
+        Design, edição audiovisual e atenção à experiência de quem usa.
       </Detail>
-      <Detail title="Confiança">Informação clara, navegação intuitiva e contato acessível.</Detail>
     </BookPage>,
     <BookPage key="process" number={4} title="Como trabalho">
-      <span className="page-kicker">Capítulo 02 · Do diálogo à entrega</span>
+      <span className="page-kicker">Capítulo 02 · Como trabalho</span>
       <h2 className="page-title">
-        Ideias ganham
+        Aprender,
         <br />
-        <em>estrutura.</em>
+        criar e
+        <br />
+        <em>entregar.</em>
       </h2>
       {[
-        ["Entender", "Conhecemos o negócio e o que ele precisa comunicar."],
-        ["Planejar", "Definimos conteúdo, escopo e organização."],
-        ["Criar", "Design e desenvolvimento caminham juntos."],
-        ["Publicar", "Testamos navegação, leitura e adaptação."],
+        ["Explorar", "Entendo o desafio, pesquiso referências e organizo a ideia."],
+        ["Projetar", "Penso na hierarquia, na interface e na experiência do usuário."],
+        ["Desenvolver", "Transformo o design em uma interface funcional e responsiva."],
+        ["Evoluir", "Testo, recebo feedback e continuo aprendendo com cada projeto."],
       ].map(([title, copy], i) => (
         <div className="step-row" key={title}>
           <span className="step-number">0{i + 1}</span>
@@ -277,13 +288,16 @@ export function createBookPages(goTo: (page: number) => void) {
       </p>
     </BookPage>,
     <BookPage key="trajectory" number={8} title="Minha trajetória">
-      <span className="page-kicker">Capítulo 03 · Uma construção contínua</span>
+      <span className="page-kicker">Capítulo 03 · Projetos em destaque</span>
       <h2 className="page-title">
-        Três projetos.
+        Cada projeto
         <br />
-        <em>Novas perspectivas.</em>
+        <em>me ensinou algo.</em>
       </h2>
-      <p className="page-copy">Três contextos, novas decisões e aprendizados em cada etapa.</p>
+      <p className="page-copy">
+        Nos meus projetos autorais, pratiquei desenvolvimento, design, organização de conteúdo e
+        experiência do usuário.
+      </p>
       {projects.map((p, i) => (
         <div className="step-row" key={p.name}>
           <span className="step-number">0{i + 1}</span>
@@ -296,53 +310,53 @@ export function createBookPages(goTo: (page: number) => void) {
       <Quote>Evoluir é olhar para o feito com novas perguntas.</Quote>
     </BookPage>,
     <BookPage key="skills" number={9} title="Habilidades">
-      <span className="page-kicker">Capítulo 04 · O que faço melhor</span>
+      <span className="page-kicker">Capítulo 04 · Habilidades</span>
       <h2 className="page-title">
-        Clareza,
+        Técnica com
         <br />
-        <em>função e detalhe.</em>
+        <em>sensibilidade.</em>
       </h2>
       <div className="service-row">
         <div className="service-title">
           <h3>UX & UI</h3>
         </div>
-        <p>Organizo informação, hierarquia e fluxos para que cada tela tenha um propósito claro.</p>
+        <p>
+          Figma, Photoshop, Illustrator, Canva e identidade visual para organizar ideias e
+          interfaces.
+        </p>
       </div>
       <div className="service-row">
         <div className="service-title">
           <h3>Front-end</h3>
         </div>
-        <p>Transformo ideias em interfaces responsivas, rápidas e cuidadas em cada detalhe.</p>
+        <p>HTML5, CSS3, JavaScript e TypeScript para criar sites e landing pages responsivos.</p>
       </div>
       <div className="service-row">
         <div className="service-title">
           <h3>Direção visual</h3>
         </div>
-        <p>Construo uma linguagem visual coerente, com tipografia, cor e ritmo próprios.</p>
+        <p>Git, GitHub e Visual Studio Code para versionar, desenvolver e cuidar dos projetos.</p>
       </div>
       <p className="small-note">
-        Acessibilidade, leitura confortável e adaptação para diferentes telas fazem parte do
-        processo.
+        Também estudo edição audiovisual com Premiere Pro e CapCut, ampliando meu olhar para
+        conteúdo digital.
       </p>
     </BookPage>,
     <BookPage key="possibilities" number={10} title="Projetos & possibilidades">
-      <span className="page-kicker">Capítulo 05 · Diferentes necessidades</span>
+      <span className="page-kicker">Capítulo 05 · Formação & cursos</span>
       <h2 className="page-title">
-        Cada projeto
+        Uma base para
         <br />
-        <em>pede uma forma.</em>
+        <em>continuar crescendo.</em>
       </h2>
       {[
+        ["Multimídia — SENAI", "Curso concluído em dezembro de 2026."],
+        ["Ensino Médio — SESI", "Formação concluída em 2026."],
         [
-          "Presença institucional",
-          "Sites para apresentar uma marca, uma história e os serviços com clareza.",
+          "Cursos complementares",
+          "Fundamentos de IA, ética e segurança cibernética, Excel e gestão de projetos.",
         ],
-        ["Catálogos e vitrines", "Experiências para organizar produtos, categorias e descobertas."],
-        ["Landing pages", "Páginas focadas em uma campanha, lançamento ou próximo passo."],
-        [
-          "Experiências autorais",
-          "Interfaces com personalidade, narrativa e espaço para explorar.",
-        ],
+        ["Interesses", "Tecnologia, indústria 4.0, ESG, descarbonização e cidadania digital."],
       ].map(([title, copy], i) => (
         <div className="step-row" key={title}>
           <span className="step-number">0{i + 1}</span>
@@ -354,59 +368,60 @@ export function createBookPages(goTo: (page: number) => void) {
       ))}
     </BookPage>,
     <BookPage key="method" number={11} title="Meu jeito de trabalhar">
-      <span className="page-kicker">Capítulo 05 · Uma parceria próxima</span>
+      <span className="page-kicker">Capítulo 06 · Presença digital</span>
       <h2 className="page-title">
-        O processo é
+        Onde você pode
         <br />
-        <em>parte do resultado.</em>
+        <em>me encontrar.</em>
       </h2>
-      <Quote>Boa comunicação transforma intenção em presença.</Quote>
-      <Detail title="Escuta">
-        Antes de criar, entendo o negócio, o público e o que precisa ser dito.
-      </Detail>
-      <Detail title="Cuidado">
-        Cada escolha é revisada para equilibrar beleza, função e facilidade de uso.
-      </Detail>
-      <Detail title="Evolução">
-        O projeto nasce pronto para crescer, receber aprendizados e novas perguntas.
-      </Detail>
+      <Quote>
+        Estou em busca da minha primeira oportunidade profissional em desenvolvimento web.
+      </Quote>
+      <Detail title="GitHub">Projetos e código em github.com/JL7490.</Detail>
+      <Detail title="Instagram">@joao_lucas7490</Detail>
+      <Detail title="Idiomas">Português nativo · Inglês avançado (C2).</Detail>
     </BookPage>,
     <BookPage key="contact" number={12} title="Vamos conversar">
-      <span className="page-kicker">Capítulo 06 · O próximo passo</span>
+      <span className="page-kicker">Capítulo 07 · O próximo passo</span>
       <h2 className="page-title intro-title">
-        Vamos escrever
+        Vamos conversar
         <br />
         <em>
-          a próxima
+          sobre o
           <br />
-          página?
+          próximo projeto.
         </em>
       </h2>
-      <p className="page-copy">Conte sobre seu negócio e o que deseja construir.</p>
+      <p className="page-copy">
+        Estou aberto a oportunidades, projetos e conversas sobre desenvolvimento web.
+      </p>
       <a className="contact-address" href={emailLink}>
         {contactEmail}
       </a>
-      <EmailCTA label="Vamos conversar" />
+      <EmailCTA label="Entrar em contato" />
       <p className="small-note">
-        José Bonifácio, São Paulo · Atendimento a pequenas e médias empresas.
+        {contactPhone} · José Bonifácio, São Paulo · {professionalTitle}
       </p>
+      <div className="small-note">
+        <a href={githubUrl}>github.com/JL7490</a> · <a href={instagramUrl}>@joao_lucas7490</a>
+      </div>
     </BookPage>,
     <BookPage key="backcover" number={13} title="Contracapa" cover>
       <div className="cover-top">
-        <span>Entre páginas</span>
+        <span>{professionalName}</span>
         <span>Vol. 01</span>
       </div>
       <div className="cover-center">
         <h2 className="cover-title">
-          Toda boa
+          Código,
           <br />
-          história
+          design e
           <br />
-          <em>continua.</em>
+          <em>evolução.</em>
         </h2>
         <div className="cover-rule" />
         <p className="cover-copy">
-          Vamos construir uma presença digital que tenha a ver com o seu negócio.
+          Uma apresentação do que faço, do que aprendi e do que ainda quero construir na web.
         </p>
         <EmailCTA label="Entre em contato" />
       </div>

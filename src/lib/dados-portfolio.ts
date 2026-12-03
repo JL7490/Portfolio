@@ -1,5 +1,13 @@
 export const contactEmail = "joao.pereira7490@gmail.com";
-export const emailLink = `mailto:${contactEmail}?subject=${encodeURIComponent("Vamos conversar sobre meu projeto?")}`;
+export const contactPhone = "(17) 99782-7005";
+export const githubUrl = "https://github.com/JL7490/Portfolio";
+export const portfolioUrl = "https://portfolio7490.vercel.app";
+export const instagramUrl = "https://instagram.com/joao_lucas7490";
+export const emailLink = `mailto:${contactEmail}?subject=${encodeURIComponent("Vamos conversar sobre uma oportunidade?")}`;
+export const professionalName = "João Lucas dos Santos Pereira";
+export const professionalTitle = "Desenvolvedor Front-end Júnior";
+export const profileSummary =
+  "Desenvolvedor front-end em início de carreira, formado em Multimídia pelo SENAI e com foco em interfaces responsivas, experiência do usuário e desenvolvimento web.";
 export const projects = [
   {
     name: "Time’s Book",
@@ -42,26 +50,26 @@ export const projects = [
   },
 ] as const;
 export const chapters = [
-  { title: "Minha visão", page: 1, number: "01" },
-  { title: "Como trabalho", page: 4, number: "02" },
-  { title: "Projetos & evolução", page: 5, number: "03" },
+  { title: "Sobre mim", page: 1, number: "01" },
+  { title: "Meu perfil", page: 4, number: "02" },
+  { title: "Projetos em destaque", page: 5, number: "03" },
   { title: "Habilidades", page: 9, number: "04" },
-  { title: "Projetos & possibilidades", page: 10, number: "05" },
+  { title: "Formação & cursos", page: 10, number: "05" },
   { title: "Vamos conversar", page: 12, number: "06" },
 ];
 export const pageLabels = [
   "Capa",
-  "Minha visão",
+  "Sobre mim",
   "Índice",
-  "Além da aparência",
+  "Meu perfil",
   "Como trabalho",
   "Time’s Book",
   "Hair Plus",
   "Scarin",
   "Minha trajetória",
   "Habilidades",
-  "Projetos & possibilidades",
-  "Meu jeito de trabalhar",
+  "Formação & cursos",
+  "Presença digital",
   "Vamos conversar",
   "Contracapa",
 ];

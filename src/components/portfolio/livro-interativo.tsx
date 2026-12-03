@@ -241,7 +241,7 @@ export default function InteractiveBook() {
             <div className="brand-name">
               Entre páginas<span className="text-primary">.</span>
             </div>
-            <div className="brand-subtitle">Portfólio de desenvolvimento web</div>
+            <div className="brand-subtitle">Apresentação profissional · Front-end</div>
           </div>
         </div>
         <nav className="header-nav" aria-label="Navegação principal">
@@ -281,7 +281,7 @@ export default function InteractiveBook() {
           aria-hidden="true"
         />
         <div className="desk-heading">
-          <span>Minha história. Meu trabalho. Minha visão.</span>
+          <span>Minha trajetória. Minhas habilidades. Meu próximo passo.</span>
           <span className="edition">Edição 01 · 2025 — 2026</span>
         </div>
         <div
