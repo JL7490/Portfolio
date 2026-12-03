@@ -295,8 +295,7 @@ export function createBookPages(goTo: (page: number) => void) {
         <em>me ensinou algo.</em>
       </h2>
       <p className="page-copy">
-        Nos meus projetos autorais, pratiquei desenvolvimento, design, organização de conteúdo e
-        experiência do usuário.
+        Nos meus projetos autorais, pratiquei desenvolvimento, design e experiência do usuário.
       </p>
       {projects.map((p, i) => (
         <div className="step-row" key={p.name}>
@@ -320,10 +319,7 @@ export function createBookPages(goTo: (page: number) => void) {
         <div className="service-title">
           <h3>UX & UI</h3>
         </div>
-        <p>
-          Figma, Photoshop, Illustrator, Canva e identidade visual para organizar ideias e
-          interfaces.
-        </p>
+        <p>Figma, Photoshop, Illustrator, Canva e identidade visual para criar interfaces.</p>
       </div>
       <div className="service-row">
         <div className="service-title">
@@ -350,13 +346,10 @@ export function createBookPages(goTo: (page: number) => void) {
         <em>continuar crescendo.</em>
       </h2>
       {[
-        ["Multimídia — SENAI", "Curso concluído em dezembro de 2026."],
-        ["Ensino Médio — SESI", "Formação concluída em 2026."],
-        [
-          "Cursos complementares",
-          "Fundamentos de IA, ética e segurança cibernética, Excel e gestão de projetos.",
-        ],
-        ["Interesses", "Tecnologia, indústria 4.0, ESG, descarbonização e cidadania digital."],
+        ["Multimídia — SENAI", "Concluído em 2026."],
+        ["Ensino Médio — SESI", "Concluído em 2026."],
+        ["Cursos complementares", "IA, ética, segurança cibernética, Excel e gestão."],
+        ["Interesses", "Tecnologia, ESG e cidadania digital."],
       ].map(([title, copy], i) => (
         <div className="step-row" key={title}>
           <span className="step-number">0{i + 1}</span>
