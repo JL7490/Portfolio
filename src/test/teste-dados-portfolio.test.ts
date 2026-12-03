@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { boundedPage, contactEmail, projects, suggestedPrices } from "@/lib/dados-portfolio";
+import { boundedPage, contactEmail, pageLabels, projects } from "@/lib/dados-portfolio";
 
 describe("Portfolio requirements", () => {
   it("presents the three projects in the user-defined semester order", () => {
@@ -12,11 +12,14 @@ describe("Portfolio requirements", () => {
   it("uses the exact contact email supplied by the user", () => {
     expect(contactEmail).toBe("joao.pereira7490@gmail.com");
   });
-  it("preserves the initial development price range", () => {
-    expect([suggestedPrices.developmentMin, suggestedPrices.developmentMax]).toEqual([800, 900]);
-  });
-  it("preserves the initial monthly maintenance price range", () => {
-    expect([suggestedPrices.maintenanceMin, suggestedPrices.maintenanceMax]).toEqual([149, 399]);
+  it("uses editorial pages focused on profile and work", () => {
+    expect(pageLabels).toContain("Habilidades");
+    expect(pageLabels).toContain("Projetos & possibilidades");
+    expect(pageLabels.slice(9, 12)).toEqual([
+      "Habilidades",
+      "Projetos & possibilidades",
+      "Meu jeito de trabalhar",
+    ]);
   });
   it("keeps navigation within the book", () => {
     expect(boundedPage(-5)).toBe(0);

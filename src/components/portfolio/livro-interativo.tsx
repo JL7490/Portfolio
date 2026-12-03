@@ -252,7 +252,7 @@ export default function InteractiveBook() {
             Projetos
           </Button>
           <Button variant="chapter" size="sm" className="desktop-nav" onClick={() => goTo(9)}>
-            Serviços
+            Habilidades
           </Button>
           <Button
             ref={indexButton}

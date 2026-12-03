@@ -45,8 +45,8 @@ export const chapters = [
   { title: "Minha visão", page: 1, number: "01" },
   { title: "Como trabalho", page: 4, number: "02" },
   { title: "Projetos & evolução", page: 5, number: "03" },
-  { title: "Serviços & investimento", page: 9, number: "04" },
-  { title: "Planos & condições", page: 10, number: "05" },
+  { title: "Habilidades", page: 9, number: "04" },
+  { title: "Projetos & possibilidades", page: 10, number: "05" },
   { title: "Vamos conversar", page: 12, number: "06" },
 ];
 export const pageLabels = [
@@ -59,18 +59,12 @@ export const pageLabels = [
   "Hair Plus",
   "Scarin",
   "Minha trajetória",
-  "Serviços",
-  "Planos & condições",
-  "Condições",
+  "Habilidades",
+  "Projetos & possibilidades",
+  "Meu jeito de trabalhar",
   "Vamos conversar",
   "Contracapa",
 ];
 export function boundedPage(page: number) {
   return Math.max(0, Math.min(pageLabels.length - 1, Math.floor(Number.isFinite(page) ? page : 0)));
 }
-export const suggestedPrices = {
-  developmentMin: 800,
-  developmentMax: 900,
-  maintenanceMin: 149,
-  maintenanceMax: 399,
-};

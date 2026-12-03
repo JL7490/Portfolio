@@ -192,10 +192,9 @@ function TermsOfService() {
     <>
       <p className="compliance-lead">Termos de uso e prestação de serviços</p>
       <p>
-        O conteúdo do portfólio é uma apresentação profissional. Textos, preços, prazos e escopos
-        são referências iniciais e não constituem proposta irrevogável. A contratação só existe após
-        proposta aceita e contrato ou confirmação escrita com escopo, preço, prazo e
-        responsabilidades.
+        O conteúdo do portfólio é uma apresentação profissional. Textos, prazos e escopos são
+        referências iniciais e não constituem compromisso irrevogável. Qualquer contratação só
+        existe após alinhamento escrito sobre escopo, prazo e responsabilidades.
       </p>
       <h3>Uso do site</h3>
       <p>

@@ -146,7 +146,7 @@ export function createBookPages(goTo: (page: number) => void) {
         <br />
         <em>uma descoberta.</em>
       </h2>
-      <p className="page-copy">Uma seleção breve de projetos, processo e serviços.</p>
+      <p className="page-copy">Uma seleção breve de projetos, habilidades e processo.</p>
       {chapters.map((c) => (
         <Button key={c.page} variant="chapter" className="chapter-row" onClick={() => goTo(c.page)}>
           <span className="chapter-label">
@@ -295,141 +295,81 @@ export function createBookPages(goTo: (page: number) => void) {
       ))}
       <Quote>Evoluir é olhar para o feito com novas perguntas.</Quote>
     </BookPage>,
-    <BookPage key="services" number={9} title="Serviços">
-      <span className="page-kicker">Capítulo 04 · Para o seu negócio</span>
+    <BookPage key="skills" number={9} title="Habilidades">
+      <span className="page-kicker">Capítulo 04 · O que faço melhor</span>
       <h2 className="page-title">
-        Uma presença
+        Clareza,
         <br />
-        <em>bem pensada.</em>
+        <em>função e detalhe.</em>
       </h2>
       <div className="service-row">
         <div className="service-title">
-          <h3>Essencial</h3>
-          <span className="service-price">R$ 800–900*</span>
+          <h3>UX & UI</h3>
         </div>
-        <p>Página institucional, serviços e contato, com layout adaptável.</p>
+        <p>Organizo informação, hierarquia e fluxos para que cada tela tenha um propósito claro.</p>
       </div>
       <div className="service-row">
         <div className="service-title">
-          <h3>Profissional</h3>
-          <span className="service-price">R$ 1.200–1.800</span>
+          <h3>Front-end</h3>
         </div>
-        <p>Mais páginas, conteúdo estratégico e navegação definida.</p>
+        <p>Transformo ideias em interfaces responsivas, rápidas e cuidadas em cada detalhe.</p>
       </div>
       <div className="service-row">
         <div className="service-title">
-          <h3>Manutenção</h3>
-          <span className="service-price">R$ 149–399/mês*</span>
+          <h3>Direção visual</h3>
         </div>
-        <p>Atualizações pontuais, conforme escopo e contrato.</p>
+        <p>Construo uma linguagem visual coerente, com tipografia, cor e ritmo próprios.</p>
       </div>
       <p className="small-note">
-        *Faixas iniciais. Detalhes, prazos e condições na página seguinte.
+        Acessibilidade, leitura confortável e adaptação para diferentes telas fazem parte do
+        processo.
       </p>
     </BookPage>,
-    <BookPage key="plans" number={10} title="Planos & condições">
-      <span className="page-kicker">Capítulo 05 · Escolha o ritmo do projeto</span>
-      <h2 className="page-title pricing-title">
-        Planos claros.
+    <BookPage key="possibilities" number={10} title="Projetos & possibilidades">
+      <span className="page-kicker">Capítulo 05 · Diferentes necessidades</span>
+      <h2 className="page-title">
+        Cada projeto
         <br />
-        <em>Decisões tranquilas.</em>
+        <em>pede uma forma.</em>
       </h2>
-      <div className="pricing-section">
-        <div className="pricing-section-title">
-          Criação de sites <span>investimento inicial</span>
+      {[
+        [
+          "Presença institucional",
+          "Sites para apresentar uma marca, uma história e os serviços com clareza.",
+        ],
+        ["Catálogos e vitrines", "Experiências para organizar produtos, categorias e descobertas."],
+        ["Landing pages", "Páginas focadas em uma campanha, lançamento ou próximo passo."],
+        [
+          "Experiências autorais",
+          "Interfaces com personalidade, narrativa e espaço para explorar.",
+        ],
+      ].map(([title, copy], i) => (
+        <div className="step-row" key={title}>
+          <span className="step-number">0{i + 1}</span>
+          <div>
+            <h3>{title}</h3>
+            <p>{copy}</p>
+          </div>
         </div>
-        <div className="pricing-row">
-          <strong>Essencial</strong>
-          <b>R$ 800–900</b>
-          <p>Uma página, apresentação, serviços e WhatsApp.</p>
-        </div>
-        <div className="pricing-row">
-          <strong>Profissional</strong>
-          <b>R$ 1.200–1.800</b>
-          <p>Várias páginas, design personalizado, SEO básico e formulário.</p>
-        </div>
-        <div className="pricing-row">
-          <strong>Personalizado</strong>
-          <b>A partir de R$ 2.000</b>
-          <p>Catálogos, integrações e recursos adicionais.</p>
-        </div>
-      </div>
-      <div className="pricing-section pricing-maintenance">
-        <div className="pricing-section-title">
-          Manutenção mensal <span>tempo incluído</span>
-        </div>
-        <div className="pricing-row">
-          <strong>Essencial</strong>
-          <b>R$ 149/mês</b>
-          <p>Atualizações e correções básicas · 30 min/mês.</p>
-        </div>
-        <div className="pricing-row">
-          <strong>Profissional</strong>
-          <b>R$ 249/mês</b>
-          <p>Promoções e ajustes frequentes · 1h30/mês.</p>
-        </div>
-        <div className="pricing-row">
-          <strong>Personalizado</strong>
-          <b>A partir de R$ 399/mês</b>
-          <p>Mais horas e acompanhamento contínuo · conforme contrato.</p>
-        </div>
-      </div>
-      <div className="pricing-extra">
-        <strong>À parte</strong> Alterações R$ 50–100 · seção R$ 100–250 · página R$ 150–350 ·
-        reformulação R$ 200–500 · funcionalidades complexas: orçamento personalizado.
-      </div>
+      ))}
     </BookPage>,
-    <BookPage key="conditions" number={11} title="Condições">
-      <span className="page-kicker">Capítulo 05 · Transparência antes de começar</span>
-      <h2 className="page-title pricing-title">
-        Tudo combinado.
+    <BookPage key="method" number={11} title="Meu jeito de trabalhar">
+      <span className="page-kicker">Capítulo 05 · Uma parceria próxima</span>
+      <h2 className="page-title">
+        O processo é
         <br />
-        <em>Sem letras miúdas.</em>
+        <em>parte do resultado.</em>
       </h2>
-      <div className="pricing-rules pricing-rules-page">
-        <div>
-          <strong>Como funciona</strong>
-          <span>50% no início · 50% antes da entrega · orçamento válido por 15 dias.</span>
-        </div>
-        <div>
-          <strong>Prazos e revisões</strong>
-          <span>
-            Essencial: 5–10 dias / 2 revisões · Profissional: 10–20 dias / 3 revisões ·
-            Personalizado: conforme orçamento.
-          </span>
-        </div>
-        <div>
-          <strong>Escopo</strong>
-          <span>
-            Cliente fornece textos, fotos, logo e informações. Domínio e hospedagem são separados,
-            salvo proposta.
-          </span>
-        </div>
-        <div>
-          <strong>Proteção</strong>
-          <span>
-            15 dias para corrigir erros do código. Mudanças fora do escopo têm novo orçamento.
-          </span>
-        </div>
-        <div>
-          <strong>Manutenção</strong>
-          <span>
-            Tempo não acumula · atendimento comercial · novas funções à parte · cancelamento
-            conforme contrato.
-          </span>
-        </div>
-        <div>
-          <strong>Transparência</strong>
-          <span>
-            Aprovações por escrito, condições para atrasos, cancelamento e entrega dos arquivos.
-            Segurança e backup somente quando executáveis.
-          </span>
-        </div>
-      </div>
-      <div className="conditions-note">
-        O objetivo é deixar o escopo claro para que cada etapa seja aprovada com segurança e
-        tranquilidade.
-      </div>
+      <Quote>Boa comunicação transforma intenção em presença.</Quote>
+      <Detail title="Escuta">
+        Antes de criar, entendo o negócio, o público e o que precisa ser dito.
+      </Detail>
+      <Detail title="Cuidado">
+        Cada escolha é revisada para equilibrar beleza, função e facilidade de uso.
+      </Detail>
+      <Detail title="Evolução">
+        O projeto nasce pronto para crescer, receber aprendizados e novas perguntas.
+      </Detail>
     </BookPage>,
     <BookPage key="contact" number={12} title="Vamos conversar">
       <span className="page-kicker">Capítulo 06 · O próximo passo</span>
