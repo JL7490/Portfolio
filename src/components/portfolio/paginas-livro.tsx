@@ -328,6 +328,10 @@ export function createBookPages(goTo: (page: number) => void) {
           </div>
         </div>
       ))}
+      <p className="page-copy">
+        Essa formação desenvolveu minha base criativa e técnica para pensar projetos digitais com
+        clareza, organização e atenção às pessoas.
+      </p>
     </BookPage>,
     <BookPage key="courses" number={10} title="Cursos & interesses">
       <span className="page-kicker">Formação complementar</span>
@@ -356,12 +360,10 @@ export function createBookPages(goTo: (page: number) => void) {
         <br />
         <em>me encontrar.</em>
       </h2>
-      <Quote>
-        Estou em busca da minha primeira oportunidade profissional em desenvolvimento web.
-      </Quote>
+      <Quote>Em busca da minha primeira oportunidade em desenvolvimento web.</Quote>
       <Detail title="GitHub">Projetos e código em github.com/JL7490.</Detail>
       <Detail title="Instagram">@joao_lucas7490</Detail>
-      <Detail title="Idiomas">Português nativo. Inglês avançado.</Detail>
+      <Detail title="Idiomas">Português nativo · Inglês avançado</Detail>
     </BookPage>,
     <BookPage key="contact" number={12} title="Vamos conversar">
       <span className="page-kicker">Capítulo 07 · O próximo passo</span>
