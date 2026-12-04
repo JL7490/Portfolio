@@ -163,3 +163,10 @@ Engine de virar página: `react-pageflip`.
 - O contador agora mostra apenas as páginas internas: `Capa` e `Contracapa` não recebem número de página.
 - A precificação ampliada foi preservada.
 - Capa inicial, contracapa final, build e 6 testes automatizados foram validados.
+
+
+## Precificação dividida e fechamento corrigido
+- A precificação foi organizada em duas páginas legíveis: planos de criação e manutenção/serviços extras.
+- A página de condições foi deslocada para depois das duas páginas de valores.
+- Contato e contracapa foram renumerados, restaurando 14 páginas totais e um spread final estável.
+- A última virada foi validada sem folha em branco posterior.

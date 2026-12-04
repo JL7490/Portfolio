@@ -19,7 +19,7 @@ describe("Portfolio requirements", () => {
   });
   it("keeps navigation within the book", () => {
     expect(boundedPage(-5)).toBe(0);
-    expect(boundedPage(25)).toBe(12);
+    expect(boundedPage(25)).toBe(13);
     expect(boundedPage(NaN)).toBe(0);
   });
 });

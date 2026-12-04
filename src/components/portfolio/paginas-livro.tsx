@@ -298,10 +298,10 @@ export function createBookPages(goTo: (page: number) => void) {
         *Faixas iniciais. Detalhes, prazos e condições na página seguinte.
       </p>
     </BookPage>,
-    <BookPage key="plans" number={9} title="Planos & condições">
+    <BookPage key="plans" number={9} title="Planos de criação">
       <span className="page-kicker">Capítulo 05 · Escolha o ritmo do projeto</span>
       <h2 className="page-title pricing-title">
-        Planos claros.
+        Criação clara.
         <br />
         <em>Decisões tranquilas.</em>
       </h2>
@@ -325,6 +325,17 @@ export function createBookPages(goTo: (page: number) => void) {
           <p>Catálogos, integrações e recursos adicionais.</p>
         </div>
       </div>
+      <p className="small-note">
+        Escolha o ponto de partida; o escopo final é alinhado na proposta.
+      </p>
+    </BookPage>,
+    <BookPage key="maintenance" number={10} title="Manutenção & extras">
+      <span className="page-kicker">Capítulo 05 · Continuidade e ajustes</span>
+      <h2 className="page-title pricing-title">
+        Depois do lançamento.
+        <br />
+        <em>Seguimos juntos.</em>
+      </h2>
       <div className="pricing-section pricing-maintenance">
         <div className="pricing-section-title">
           Manutenção mensal <span>tempo incluído</span>
@@ -350,7 +361,7 @@ export function createBookPages(goTo: (page: number) => void) {
         reformulação R$ 200–500 · funcionalidades complexas: orçamento personalizado.
       </div>
     </BookPage>,
-    <BookPage key="conditions" number={10} title="Condições">
+    <BookPage key="conditions" number={11} title="Condições">
       <span className="page-kicker">Capítulo 05 · Transparência antes de começar</span>
       <h2 className="page-title pricing-title">
         Tudo combinado.
@@ -402,7 +413,7 @@ export function createBookPages(goTo: (page: number) => void) {
         tranquilidade.
       </div>
     </BookPage>,
-    <BookPage key="contact" number={11} title="Vamos conversar">
+    <BookPage key="contact" number={12} title="Vamos conversar">
       <span className="page-kicker">Capítulo 06 · O próximo passo</span>
       <h2 className="page-title intro-title">
         Vamos escrever
@@ -422,7 +433,7 @@ export function createBookPages(goTo: (page: number) => void) {
         José Bonifácio, São Paulo · Atendimento a pequenas e médias empresas.
       </p>
     </BookPage>,
-    <BookPage key="backcover" number={12} title="Contracapa" cover>
+    <BookPage key="backcover" number={13} title="Contracapa" cover>
       <div className="cover-top">
         <span>Entre páginas</span>
         <span>Vol. 01</span>
