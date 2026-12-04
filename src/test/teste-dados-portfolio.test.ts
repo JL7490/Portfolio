@@ -26,7 +26,8 @@ describe("Apresentação profissional", () => {
 
   it("organiza o livro como uma apresentação pessoal", () => {
     expect(pageLabels).toContain("Sobre mim");
-    expect(pageLabels).toContain("Formação & cursos");
+    expect(pageLabels).toContain("Formação");
+    expect(pageLabels).toContain("Cursos & interesses");
     expect(pageLabels).toContain("Presença digital");
     expect(pageLabels.slice(1, 6)).toEqual([
       "Sobre mim",
@@ -39,7 +40,7 @@ describe("Apresentação profissional", () => {
 
   it("mantém a navegação dentro do livro", () => {
     expect(boundedPage(-5)).toBe(0);
-    expect(boundedPage(25)).toBe(12);
+    expect(boundedPage(25)).toBe(13);
     expect(boundedPage(NaN)).toBe(0);
   });
 });

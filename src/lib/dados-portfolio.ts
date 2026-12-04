@@ -41,8 +41,8 @@ export const chapters = [
   { title: "Meu perfil", page: 4, number: "02" },
   { title: "Projetos em destaque", page: 5, number: "03" },
   { title: "Habilidades", page: 8, number: "04" },
-  { title: "Formação & cursos", page: 9, number: "05" },
-  { title: "Vamos conversar", page: 11, number: "06" },
+  { title: "Formação", page: 9, number: "05" },
+  { title: "Vamos conversar", page: 12, number: "06" },
 ];
 export const pageLabels = [
   "Capa",
@@ -54,7 +54,8 @@ export const pageLabels = [
   "Hair Plus",
   "Minha trajetória",
   "Habilidades",
-  "Formação & cursos",
+  "Formação",
+  "Cursos & interesses",
   "Presença digital",
   "Vamos conversar",
   "Contracapa",

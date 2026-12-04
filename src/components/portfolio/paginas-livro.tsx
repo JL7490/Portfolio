@@ -309,8 +309,8 @@ export function createBookPages(goTo: (page: number) => void) {
         conteúdo digital.
       </p>
     </BookPage>,
-    <BookPage key="possibilities" number={9} title="Formação & cursos">
-      <span className="page-kicker">Capítulo 05 · Formação & cursos</span>
+    <BookPage key="education" number={9} title="Formação">
+      <span className="page-kicker">Capítulo 05 · Formação</span>
       <h2 className="page-title">
         Uma base para
         <br />
@@ -319,6 +319,24 @@ export function createBookPages(goTo: (page: number) => void) {
       {[
         ["Multimídia — SENAI", "Concluído em 2026."],
         ["Ensino Médio — SESI", "Concluído em 2026."],
+      ].map(([title, copy], i) => (
+        <div className="step-row" key={title}>
+          <span className="step-number">0{i + 1}</span>
+          <div>
+            <h3>{title}</h3>
+            <p>{copy}</p>
+          </div>
+        </div>
+      ))}
+    </BookPage>,
+    <BookPage key="courses" number={10} title="Cursos & interesses">
+      <span className="page-kicker">Formação complementar</span>
+      <h2 className="page-title">
+        Sempre em
+        <br />
+        <em>movimento.</em>
+      </h2>
+      {[
         ["Cursos complementares", "IA, ética, segurança cibernética, Excel e gestão."],
         ["Interesses", "Tecnologia, ESG e cidadania digital."],
       ].map(([title, copy], i) => (
@@ -331,7 +349,7 @@ export function createBookPages(goTo: (page: number) => void) {
         </div>
       ))}
     </BookPage>,
-    <BookPage key="method" number={10} title="Presença digital">
+    <BookPage key="method" number={11} title="Presença digital">
       <span className="page-kicker">Capítulo 06 · Presença digital</span>
       <h2 className="page-title">
         Onde você pode
@@ -343,9 +361,9 @@ export function createBookPages(goTo: (page: number) => void) {
       </Quote>
       <Detail title="GitHub">Projetos e código em github.com/JL7490.</Detail>
       <Detail title="Instagram">@joao_lucas7490</Detail>
-      <Detail title="Idiomas">Português nativo · Inglês avançado (C2).</Detail>
+      <Detail title="Idiomas">Português nativo. Inglês avançado.</Detail>
     </BookPage>,
-    <BookPage key="contact" number={11} title="Vamos conversar">
+    <BookPage key="contact" number={12} title="Vamos conversar">
       <span className="page-kicker">Capítulo 07 · O próximo passo</span>
       <h2 className="page-title intro-title">
         Vamos conversar
@@ -370,7 +388,7 @@ export function createBookPages(goTo: (page: number) => void) {
         <a href={githubUrl}>github.com/JL7490</a> · <a href={instagramUrl}>@joao_lucas7490</a>
       </div>
     </BookPage>,
-    <BookPage key="backcover" number={12} title="Contracapa" cover>
+    <BookPage key="backcover" number={13} title="Contracapa" cover>
       <div className="cover-top">
         <span>{professionalName}</span>
         <span>Vol. 01</span>
