@@ -35,27 +35,14 @@ export const projects = [
       scope: "Categorias, busca e apresentação de produtos",
     },
   },
-  {
-    name: "Scarin",
-    period: "1º semestre · 2026",
-    url: "https://scarin-sage.vercel.app",
-    semester: 1,
-    year: 2026,
-    case: {
-      context: "Experiência para veículos",
-      challenge: "Ajudar o visitante a encontrar o próximo carro com confiança.",
-      role: "UX, UI e desenvolvimento",
-      scope: "Catálogo, filtros e contato comercial",
-    },
-  },
 ] as const;
 export const chapters = [
   { title: "Sobre mim", page: 1, number: "01" },
   { title: "Meu perfil", page: 4, number: "02" },
   { title: "Projetos em destaque", page: 5, number: "03" },
-  { title: "Habilidades", page: 9, number: "04" },
-  { title: "Formação & cursos", page: 10, number: "05" },
-  { title: "Vamos conversar", page: 12, number: "06" },
+  { title: "Habilidades", page: 8, number: "04" },
+  { title: "Formação & cursos", page: 9, number: "05" },
+  { title: "Vamos conversar", page: 11, number: "06" },
 ];
 export const pageLabels = [
   "Capa",
@@ -65,7 +52,6 @@ export const pageLabels = [
   "Como trabalho",
   "Time’s Book",
   "Hair Plus",
-  "Scarin",
   "Minha trajetória",
   "Habilidades",
   "Formação & cursos",

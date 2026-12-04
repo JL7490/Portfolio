@@ -14,8 +14,7 @@ export const Route = createFileRoute("/")({
       },
       {
         name: "description",
-        content:
-          "Conheça minha trajetória, Time’s Book, Hair Plus e Scarin em um livro interativo.",
+        content: "Conheça minha trajetória, Time’s Book e Hair Plus em um livro interativo.",
       },
       { property: "og:title", content: "Entre páginas — Sites com propósito" },
       {

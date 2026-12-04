@@ -10,11 +10,10 @@ import {
 } from "@/lib/dados-portfolio";
 
 describe("Apresentação profissional", () => {
-  it("mantém os três projetos na ordem definida", () => {
+  it("mantém os dois projetos exibidos na ordem definida", () => {
     expect(projects.map((p) => [p.year, p.semester, p.url])).toEqual([
       [2025, 1, "https://time-s-book.vercel.app/inicial"],
       [2025, 2, "https://hair-plus-main.vercel.app"],
-      [2026, 1, "https://scarin-sage.vercel.app"],
     ]);
   });
 
@@ -40,7 +39,7 @@ describe("Apresentação profissional", () => {
 
   it("mantém a navegação dentro do livro", () => {
     expect(boundedPage(-5)).toBe(0);
-    expect(boundedPage(25)).toBe(13);
+    expect(boundedPage(25)).toBe(12);
     expect(boundedPage(NaN)).toBe(0);
   });
 });

@@ -15,7 +15,6 @@ import {
 } from "@/lib/dados-portfolio";
 import timeImage from "@/assets/projects/livro-tempo.png";
 import hairImage from "@/assets/projects/produto-cabelos.jpg";
-import scarinImage from "@/assets/projects/veiculo-scarin.jpg";
 
 type PageProps = { number: number; title: string; children: ReactNode; cover?: boolean };
 
@@ -134,7 +133,7 @@ export function createBookPages(goTo: (page: number) => void) {
         <em>curiosidade.</em>
       </h2>
       <p className="page-copy">{profileSummary}</p>
-      <Button variant="chapter" className="px-0 page-action" onClick={() => goTo(9)}>
+      <Button variant="chapter" className="px-0 page-action" onClick={() => goTo(8)}>
         Ver minhas habilidades <ArrowUpRight />
       </Button>
       <div>
@@ -259,35 +258,7 @@ export function createBookPages(goTo: (page: number) => void) {
         Catálogo de produtos para cuidado com os cabelos, organizado para descoberta.
       </p>
     </BookPage>,
-    <BookPage key="scarin" number={7} title="Scarin">
-      <span className="page-kicker">03 / 03 · Projeto autoral</span>
-      <div className="project-heading">
-        <h2>Scarin</h2>
-        <span className="project-year">2026</span>
-      </div>
-      <Button variant="chapter" className="project-visit" asChild>
-        <a href={projects[2].url} target="_blank" rel="noopener noreferrer">
-          Visitar projeto <ArrowUpRight />
-        </a>
-      </Button>
-      <div className="project-tags">
-        <span>Veículos</span>
-        <span>Catálogo</span>
-      </div>
-      <img
-        className="project-image"
-        src={scarinImage}
-        width={1200}
-        height={675}
-        alt="Veículo apresentado em uma composição escura"
-        loading="lazy"
-      />
-      <CaseProof project={projects[2]} />
-      <p className="page-copy">
-        Experiência digital para explorar veículos e encontrar o próximo carro.
-      </p>
-    </BookPage>,
-    <BookPage key="trajectory" number={8} title="Minha trajetória">
+    <BookPage key="trajectory" number={7} title="Minha trajetória">
       <span className="page-kicker">Capítulo 03 · Projetos em destaque</span>
       <h2 className="page-title">
         Cada projeto
@@ -308,7 +279,7 @@ export function createBookPages(goTo: (page: number) => void) {
       ))}
       <Quote>Evoluir é olhar para o feito com novas perguntas.</Quote>
     </BookPage>,
-    <BookPage key="skills" number={9} title="Habilidades">
+    <BookPage key="skills" number={8} title="Habilidades">
       <span className="page-kicker">Capítulo 04 · Habilidades</span>
       <h2 className="page-title">
         Técnica com
@@ -338,7 +309,7 @@ export function createBookPages(goTo: (page: number) => void) {
         conteúdo digital.
       </p>
     </BookPage>,
-    <BookPage key="possibilities" number={10} title="Projetos & possibilidades">
+    <BookPage key="possibilities" number={9} title="Formação & cursos">
       <span className="page-kicker">Capítulo 05 · Formação & cursos</span>
       <h2 className="page-title">
         Uma base para
@@ -360,7 +331,7 @@ export function createBookPages(goTo: (page: number) => void) {
         </div>
       ))}
     </BookPage>,
-    <BookPage key="method" number={11} title="Meu jeito de trabalhar">
+    <BookPage key="method" number={10} title="Presença digital">
       <span className="page-kicker">Capítulo 06 · Presença digital</span>
       <h2 className="page-title">
         Onde você pode
@@ -374,7 +345,7 @@ export function createBookPages(goTo: (page: number) => void) {
       <Detail title="Instagram">@joao_lucas7490</Detail>
       <Detail title="Idiomas">Português nativo · Inglês avançado (C2).</Detail>
     </BookPage>,
-    <BookPage key="contact" number={12} title="Vamos conversar">
+    <BookPage key="contact" number={11} title="Vamos conversar">
       <span className="page-kicker">Capítulo 07 · O próximo passo</span>
       <h2 className="page-title intro-title">
         Vamos conversar
@@ -399,7 +370,7 @@ export function createBookPages(goTo: (page: number) => void) {
         <a href={githubUrl}>github.com/JL7490</a> · <a href={instagramUrl}>@joao_lucas7490</a>
       </div>
     </BookPage>,
-    <BookPage key="backcover" number={13} title="Contracapa" cover>
+    <BookPage key="backcover" number={12} title="Contracapa" cover>
       <div className="cover-top">
         <span>{professionalName}</span>
         <span>Vol. 01</span>
