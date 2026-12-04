@@ -21,11 +21,9 @@ Engine de virar página: `react-pageflip`.
 ## Estado atual
 - Livro publicado e funcionando em desktop e celular; navegação por botões, roda, teclado e índice.
 - Publicações reais: Time's Book (2025 S1) e Hair Plus (2025 S2).
-- Scarin (2026 S1): o link enviado está fora do ar, então a página mostra um aviso de prévia indisponível.
 
 ## Pendências
-1. Scarin sem prévia — falta um endereço acessível para capturar a tela e confirmar os detalhes.
-2. No celular, o botão "Próxima página" não avança a página visível (a engine não atualiza o estado).
+1. No celular, o botão "Próxima página" não avança a página visível (a engine não atualiza o estado).
 
 ## Como rodar
 `bun install` e depois `bun run dev`. Testes: `bunx vitest run`.
@@ -47,8 +45,8 @@ Engine de virar página: `react-pageflip`.
 
 ## Edição compacta com assets reais
 - O ZIP `w.zip` foi auditado e os logos/banners não foram usados na composição principal.
-- Foram incorporadas apenas três imagens de projeto sem banner: Time’s Book, Hair Plus e Scarin.
-- O livro foi reduzido de 16 para 12 páginas, reunindo cada projeto em uma página e removendo páginas intermediárias repetitivas.
+- Foram incorporadas duas imagens de projeto sem banner: Time’s Book e Hair Plus.
+- O livro foi reduzido de 16 páginas, reunindo cada projeto em uma página e removendo páginas intermediárias repetitivas.
 - Textos editoriais foram encurtados e a cor/opacity tipográfica foi fortalecida.
 - Build e 6 testes automatizados aprovados; desktop e mobile revisados.
 
@@ -99,7 +97,7 @@ Engine de virar página: `react-pageflip`.
 
 
 ## CTA dos projetos reposicionado
-- “Visitar projeto” foi movido para imediatamente abaixo do nome de Time’s Book, Hair Plus e Scarin.
+- “Visitar projeto” foi movido para imediatamente abaixo do nome de Time’s Book e Hair Plus.
 - O link recebeu área de clique clara, sublinhado editorial e microinteração no ícone.
 - A posição foi validada visualmente no spread de projetos; build e 6 testes aprovados.
 

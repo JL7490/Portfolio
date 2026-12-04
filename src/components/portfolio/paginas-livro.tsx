@@ -4,7 +4,6 @@ import { Button } from "@/components/ui/button";
 import { chapters, contactEmail, emailLink, projects } from "@/lib/dados-portfolio";
 import timeImage from "@/assets/projects/livro-tempo.png";
 import hairImage from "@/assets/projects/produto-cabelos.jpg";
-import scarinImage from "@/assets/projects/veiculo-scarin.jpg";
 
 type PageProps = { number: number; title: string; children: ReactNode; cover?: boolean };
 
@@ -195,7 +194,7 @@ export function createBookPages(goTo: (page: number) => void) {
       ))}
     </BookPage>,
     <BookPage key="time" number={5} title="Time’s Book">
-      <span className="page-kicker">01 / 03 · Projeto autoral</span>
+      <span className="page-kicker">01 / 02 · Projeto autoral</span>
       <div className="project-heading">
         <h2>Time’s Book</h2>
         <span className="project-year">2025</span>
@@ -221,7 +220,7 @@ export function createBookPages(goTo: (page: number) => void) {
       <p className="page-copy">Uma comunidade para reunir leituras, avaliações e descobertas.</p>
     </BookPage>,
     <BookPage key="hair" number={6} title="Hair Plus">
-      <span className="page-kicker">02 / 03 · Projeto autoral</span>
+      <span className="page-kicker">02 / 02 · Projeto autoral</span>
       <div className="project-heading">
         <h2>Hair Plus</h2>
         <span className="project-year">2025</span>
@@ -248,42 +247,14 @@ export function createBookPages(goTo: (page: number) => void) {
         Catálogo de produtos para cuidado com os cabelos, organizado para descoberta.
       </p>
     </BookPage>,
-    <BookPage key="scarin" number={7} title="Scarin">
-      <span className="page-kicker">03 / 03 · Projeto autoral</span>
-      <div className="project-heading">
-        <h2>Scarin</h2>
-        <span className="project-year">2026</span>
-      </div>
-      <Button variant="chapter" className="project-visit" asChild>
-        <a href={projects[2].url} target="_blank" rel="noopener noreferrer">
-          Visitar projeto <ArrowUpRight />
-        </a>
-      </Button>
-      <div className="project-tags">
-        <span>Veículos</span>
-        <span>Catálogo</span>
-      </div>
-      <img
-        className="project-image"
-        src={scarinImage}
-        width={1200}
-        height={675}
-        alt="Veículo apresentado em uma composição escura"
-        loading="lazy"
-      />
-      <CaseProof project={projects[2]} />
-      <p className="page-copy">
-        Experiência digital para explorar veículos e encontrar o próximo carro.
-      </p>
-    </BookPage>,
-    <BookPage key="trajectory" number={8} title="Minha trajetória">
+    <BookPage key="trajectory" number={7} title="Minha trajetória">
       <span className="page-kicker">Capítulo 03 · Uma construção contínua</span>
       <h2 className="page-title">
-        Três projetos.
+        Dois projetos.
         <br />
         <em>Novas perspectivas.</em>
       </h2>
-      <p className="page-copy">Três contextos, novas decisões e aprendizados em cada etapa.</p>
+      <p className="page-copy">Dois contextos, novas decisões e aprendizados em cada etapa.</p>
       {projects.map((p, i) => (
         <div className="step-row" key={p.name}>
           <span className="step-number">0{i + 1}</span>
@@ -295,7 +266,7 @@ export function createBookPages(goTo: (page: number) => void) {
       ))}
       <Quote>Evoluir é olhar para o feito com novas perguntas.</Quote>
     </BookPage>,
-    <BookPage key="services" number={9} title="Serviços">
+    <BookPage key="services" number={8} title="Serviços">
       <span className="page-kicker">Capítulo 04 · Para o seu negócio</span>
       <h2 className="page-title">
         Uma presença
@@ -327,7 +298,7 @@ export function createBookPages(goTo: (page: number) => void) {
         *Faixas iniciais. Detalhes, prazos e condições na página seguinte.
       </p>
     </BookPage>,
-    <BookPage key="plans" number={10} title="Planos & condições">
+    <BookPage key="plans" number={9} title="Planos & condições">
       <span className="page-kicker">Capítulo 05 · Escolha o ritmo do projeto</span>
       <h2 className="page-title pricing-title">
         Planos claros.
@@ -379,7 +350,7 @@ export function createBookPages(goTo: (page: number) => void) {
         reformulação R$ 200–500 · funcionalidades complexas: orçamento personalizado.
       </div>
     </BookPage>,
-    <BookPage key="conditions" number={11} title="Condições">
+    <BookPage key="conditions" number={10} title="Condições">
       <span className="page-kicker">Capítulo 05 · Transparência antes de começar</span>
       <h2 className="page-title pricing-title">
         Tudo combinado.
@@ -431,7 +402,7 @@ export function createBookPages(goTo: (page: number) => void) {
         tranquilidade.
       </div>
     </BookPage>,
-    <BookPage key="contact" number={12} title="Vamos conversar">
+    <BookPage key="contact" number={11} title="Vamos conversar">
       <span className="page-kicker">Capítulo 06 · O próximo passo</span>
       <h2 className="page-title intro-title">
         Vamos escrever
@@ -451,7 +422,7 @@ export function createBookPages(goTo: (page: number) => void) {
         José Bonifácio, São Paulo · Atendimento a pequenas e médias empresas.
       </p>
     </BookPage>,
-    <BookPage key="backcover" number={13} title="Contracapa" cover>
+    <BookPage key="backcover" number={12} title="Contracapa" cover>
       <div className="cover-top">
         <span>Entre páginas</span>
         <span>Vol. 01</span>
